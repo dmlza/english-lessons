@@ -1,0 +1,634 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Relationship Vocabulary Lessons</title>
+        <style>
+            * {
+                margin: 0;
+                padding: 0;
+                box-sizing: border-box;
+            }
+
+            body {
+                font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+                background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+                min-height: 100vh;
+                padding: 20px;
+            }
+
+            .container {
+                max-width: 1200px;
+                margin: 0 auto;
+                background: white;
+                border-radius: 20px;
+                box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+                overflow: hidden;
+            }
+
+            .header {
+                background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+                color: white;
+                padding: 30px;
+                text-align: center;
+            }
+
+            .header h1 {
+                font-size: 2.5em;
+                margin-bottom: 10px;
+            }
+
+            .set-selector {
+                display: flex;
+                gap: 10px;
+                margin-top: 20px;
+                justify-content: center;
+                flex-wrap: wrap;
+            }
+
+            .set-btn {
+                background: rgba(255, 255, 255, 0.2);
+                border: 2px solid white;
+                color: white;
+                padding: 8px 16px;
+                border-radius: 8px;
+                cursor: pointer;
+                transition: all 0.3s;
+                font-size: 14px;
+            }
+
+            .set-btn:hover {
+                background: white;
+                color: #667eea;
+                transform: translateY(-2px);
+            }
+
+            .set-btn.active {
+                background: white;
+                color: #667eea;
+            }
+
+            .nav-buttons {
+                display: flex;
+                justify-content: space-between;
+                padding: 20px 30px;
+                background: #f8f9fa;
+                border-bottom: 2px solid #e9ecef;
+            }
+
+            .nav-btn {
+                background: #667eea;
+                color: white;
+                border: none;
+                padding: 12px 24px;
+                border-radius: 8px;
+                cursor: pointer;
+                font-size: 16px;
+                font-weight: 600;
+                transition: all 0.3s;
+            }
+
+            .nav-btn:hover {
+                background: #764ba2;
+                transform: translateY(-2px);
+            }
+
+            .nav-btn:disabled {
+                background: #ccc;
+                cursor: not-allowed;
+                transform: none;
+            }
+
+            .content {
+                padding: 40px;
+            }
+
+            .section {
+                display: none;
+                animation: fadeIn 0.5s;
+            }
+
+            .section.active {
+                display: block;
+            }
+
+            @keyframes fadeIn {
+                from {
+                    opacity: 0;
+                    transform: translateY(20px);
+                }
+                to {
+                    opacity: 1;
+                    transform: translateY(0);
+                }
+            }
+
+            .vocab-card {
+                background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+                color: white;
+                padding: 30px;
+                border-radius: 15px;
+                margin-bottom: 20px;
+            }
+
+            .vocab-item {
+                margin-bottom: 20px;
+            }
+
+            .vocab-item h3 {
+                font-size: 1.8em;
+                margin-bottom: 5px;
+            }
+
+            .vocab-item .type {
+                font-size: 0.9em;
+                opacity: 0.9;
+                margin-bottom: 10px;
+            }
+
+            .vocab-item .definition {
+                font-size: 1.2em;
+                line-height: 1.6;
+            }
+
+            .story-card {
+                background: #f8f9fa;
+                padding: 30px;
+                border-radius: 15px;
+                margin-bottom: 20px;
+                border-left: 5px solid #667eea;
+            }
+
+            .story-card h2 {
+                color: #667eea;
+                margin-bottom: 15px;
+            }
+
+            .story-text {
+                font-size: 1.2em;
+                line-height: 1.8;
+                color: #333;
+            }
+
+            .questions {
+                background: #fff3cd;
+                padding: 25px;
+                border-radius: 15px;
+                margin-top: 20px;
+                border-left: 5px solid #ffc107;
+            }
+
+            .questions h3 {
+                color: #856404;
+                margin-bottom: 15px;
+            }
+
+            .question {
+                margin: 15px 0;
+                font-size: 1.1em;
+                color: #333;
+            }
+
+            .true-false {
+                margin-top: 30px;
+            }
+
+            .tf-item {
+                background: white;
+                padding: 20px;
+                border-radius: 10px;
+                margin-bottom: 15px;
+                border: 2px solid #e9ecef;
+                transition: all 0.3s;
+            }
+
+            .tf-item:hover {
+                border-color: #667eea;
+                box-shadow: 0 5px 15px rgba(102, 126, 234, 0.2);
+            }
+
+            .tf-statement {
+                font-size: 1.1em;
+                margin-bottom: 15px;
+                color: #333;
+            }
+
+            .tf-buttons {
+                display: flex;
+                gap: 10px;
+            }
+
+            .tf-btn {
+                flex: 1;
+                padding: 12px;
+                border: 2px solid;
+                border-radius: 8px;
+                cursor: pointer;
+                font-size: 16px;
+                font-weight: 600;
+                transition: all 0.3s;
+            }
+
+            .tf-btn.true {
+                background: white;
+                border-color: #28a745;
+                color: #28a745;
+            }
+
+            .tf-btn.false {
+                background: white;
+                border-color: #dc3545;
+                color: #dc3545;
+            }
+
+            .tf-btn:hover {
+                transform: translateY(-2px);
+            }
+
+            .tf-btn.true:hover {
+                background: #28a745;
+                color: white;
+            }
+
+            .tf-btn.false:hover {
+                background: #dc3545;
+                color: white;
+            }
+
+            .answer {
+                display: none;
+                margin-top: 10px;
+                padding: 15px;
+                border-radius: 8px;
+                font-size: 1em;
+            }
+
+            .answer.show {
+                display: block;
+                animation: fadeIn 0.3s;
+            }
+
+            .answer.correct {
+                background: #d4edda;
+                color: #155724;
+                border: 2px solid #28a745;
+            }
+
+            .answer.incorrect {
+                background: #f8d7da;
+                color: #721c24;
+                border: 2px solid #dc3545;
+            }
+
+            .section-tabs {
+                display: flex;
+                gap: 10px;
+                margin-bottom: 30px;
+                flex-wrap: wrap;
+            }
+
+            .tab-btn {
+                background: #e9ecef;
+                border: none;
+                padding: 12px 24px;
+                border-radius: 8px;
+                cursor: pointer;
+                font-size: 16px;
+                transition: all 0.3s;
+            }
+
+            .tab-btn:hover {
+                background: #dee2e6;
+            }
+
+            .tab-btn.active {
+                background: #667eea;
+                color: white;
+            }
+
+            .grammar-box {
+                background: #e7f3ff;
+                padding: 25px;
+                border-radius: 15px;
+                margin-top: 20px;
+                border-left: 5px solid #2196f3;
+            }
+
+            .grammar-box h3 {
+                color: #1976d2;
+                margin-bottom: 15px;
+                font-size: 1.3em;
+            }
+
+            .grammar-example {
+                margin: 10px 0;
+                font-size: 1.1em;
+                padding: 10px;
+                background: white;
+                border-radius: 8px;
+            }
+
+            .loading {
+                text-align: center;
+                padding: 40px;
+                color: #667eea;
+                font-size: 1.2em;
+            }
+
+            .error {
+                background: #f8d7da;
+                color: #721c24;
+                padding: 20px;
+                border-radius: 10px;
+                margin: 20px;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="container">
+            <div class="header">
+                <h1>💕 Relationship & Communication Vocabulary</h1>
+                <p style="font-size: 1.2em; margin-top: 10px">
+                    Interactive Lesson Tool
+                </p>
+                <div class="set-selector" id="setSelector"></div>
+            </div>
+
+            <div class="nav-buttons">
+                <button class="nav-btn" id="prevBtn" onclick="changeSet(-1)">
+                    ← Previous Set
+                </button>
+                <span
+                    style="align-self: center; font-weight: 600; color: #667eea"
+                    id="setNumber"
+                    >Set 1 of 30</span
+                >
+                <button class="nav-btn" id="nextBtn" onclick="changeSet(1)">
+                    Next Set →
+                </button>
+            </div>
+
+            <div class="content">
+                <div class="section-tabs">
+                    <button class="tab-btn active" onclick="showTab('vocab')">
+                        📚 Vocabulary
+                    </button>
+                    <button class="tab-btn" onclick="showTab('story')">
+                        📖 Story
+                    </button>
+                    <button class="tab-btn" onclick="showTab('truefalse')">
+                        ✓✗ True/False
+                    </button>
+                    <button class="tab-btn" onclick="showTab('grammar')">
+                        📝 Grammar
+                    </button>
+                </div>
+
+                <div id="vocabSection" class="section active">
+                    <div class="loading">Loading vocabulary...</div>
+                </div>
+                <div id="storySection" class="section">
+                    <div class="loading">Loading story...</div>
+                </div>
+                <div id="trueFalseSection" class="section">
+                    <div class="loading">Loading activities...</div>
+                </div>
+                <div id="grammarSection" class="section">
+                    <div class="loading">Loading grammar...</div>
+                </div>
+            </div>
+        </div>
+
+        <script>
+            let vocabData = [];
+            let storiesData = [];
+            let trueFalseData = [];
+            let grammarData = [];
+            let currentSet = 0;
+            let currentTab = "vocab";
+
+            async function loadData() {
+                try {
+                    const [vocab, stories, tf, grammar] = await Promise.all([
+                        fetch("vocab.json").then((r) => r.json()),
+                        fetch("stories.json").then((r) => r.json()),
+                        fetch("truefalse.json").then((r) => r.json()),
+                        fetch("grammar.json").then((r) => r.json()),
+                    ]);
+
+                    vocabData = vocab;
+                    storiesData = stories;
+                    trueFalseData = tf;
+                    grammarData = grammar;
+
+                    init();
+                } catch (error) {
+                    console.error("Error loading data:", error);
+                    document.querySelector(".content").innerHTML =
+                        '<div class="error">Error loading lesson data. Make sure all JSON files are in the same folder as this HTML file.</div>';
+                }
+            }
+
+            function init() {
+                const selector = document.getElementById("setSelector");
+                const totalSets = Math.max(
+                    vocabData.length,
+                    storiesData.length,
+                    trueFalseData.length,
+                    grammarData.length,
+                );
+
+                for (let i = 0; i < totalSets; i++) {
+                    const btn = document.createElement("button");
+                    btn.className = "set-btn" + (i === 0 ? " active" : "");
+                    btn.textContent = i + 1;
+                    btn.onclick = () => jumpToSet(i);
+                    selector.appendChild(btn);
+                }
+                updateContent();
+            }
+
+            function jumpToSet(index) {
+                currentSet = index;
+                document.querySelectorAll(".set-btn").forEach((btn, i) => {
+                    btn.classList.toggle("active", i === index);
+                });
+                updateContent();
+            }
+
+            function changeSet(direction) {
+                const totalSets = Math.max(
+                    vocabData.length,
+                    storiesData.length,
+                    trueFalseData.length,
+                    grammarData.length,
+                );
+                const newSet = currentSet + direction;
+                if (newSet >= 0 && newSet < totalSets) {
+                    jumpToSet(newSet);
+                }
+            }
+
+            function showTab(tab) {
+                currentTab = tab;
+                document
+                    .querySelectorAll(".section")
+                    .forEach((s) => s.classList.remove("active"));
+                document
+                    .querySelectorAll(".tab-btn")
+                    .forEach((b) => b.classList.remove("active"));
+
+                const sections = {
+                    vocab: "vocabSection",
+                    story: "storySection",
+                    truefalse: "trueFalseSection",
+                    grammar: "grammarSection",
+                };
+
+                document.getElementById(sections[tab]).classList.add("active");
+                event.target.classList.add("active");
+            }
+
+            function updateContent() {
+                const totalSets = Math.max(
+                    vocabData.length,
+                    storiesData.length,
+                    trueFalseData.length,
+                    grammarData.length,
+                );
+                document.getElementById("setNumber").textContent =
+                    `Set ${currentSet + 1} of ${totalSets}`;
+                document.getElementById("prevBtn").disabled = currentSet === 0;
+                document.getElementById("nextBtn").disabled =
+                    currentSet === totalSets - 1;
+
+                const vocab = vocabData[currentSet];
+                const vocabHTML = vocab ? `
+                    <div style="display: grid; grid-template-columns: 2fr 1fr; gap: 20px;">
+                        <div class="vocab-card">
+                            <h2 style="margin-bottom: 25px; font-size: 2em;">${vocab.title}</h2>
+                            ${vocab.words.map(w => `
+                                <div class="vocab-item">
+                                    <h3>${w.word}</h3>
+                                    <div class="type">(${w.type})</div>
+                                    <div class="definition">${w.def}</div>
+                                </div>
+                            `).join('')}
+                        </div>
+
+                        <div style="background: white; padding: 20px; border-radius: 15px; border: 2px solid #667eea;">
+                            <h3 style="color: #667eea; margin-bottom: 15px; text-align: center;">Parts of Speech</h3>
+                            <div style="display: grid; gap: 8px; font-size: 0.9em;">
+                                <div style="background: #e7f3ff; padding: 8px; border-radius: 6px;">
+                                    <strong>Noun:</strong> Person, place, thing
+                                </div>
+                                <div style="background: #ffe7e7; padding: 8px; border-radius: 6px;">
+                                    <strong>Verb:</strong> Action word
+                                </div>
+                                <div style="background: #e7ffe7; padding: 8px; border-radius: 6px;">
+                                    <strong>Adjective:</strong> Describes noun
+                                </div>
+                                <div style="background: #fff3e7; padding: 8px; border-radius: 6px;">
+                                    <strong>Adverb:</strong> Describes verb
+                                </div>
+                                <div style="background: #f3e7ff; padding: 8px; border-radius: 6px;">
+                                    <strong>Phrasal Verb:</strong> Verb + preposition
+                                </div>
+                            </div>
+
+                            <div style="margin-top: 20px;">
+                                <h4 style="color: #667eea; margin-bottom: 10px; font-size: 0.95em;">✏️ Quick Notes:</h4>
+                                <textarea style="width: 100%; height: 80px; padding: 10px; border: 2px solid #e9ecef; border-radius: 8px; font-size: 0.9em; resize: vertical;" placeholder="Type notes here..."></textarea>
+                            </div>
+                        </div>
+                    </div>
+                ` : `<div class="vocab-card"><h2>SET ${currentSet + 1}</h2><p style="font-size: 1.2em;">Add vocabulary data for this set in vocab.json</p></div>`;
+            `
+                    : `<div class="vocab-card"><h2>SET ${currentSet + 1}</h2><p style="font-size: 1.2em;">Add vocabulary data for this set in vocab.json</p></div>`;
+
+                const story = storiesData[currentSet];
+                const storyHTML = story
+                    ? `
+                <div class="story-card">
+                    <h2>📖 Story</h2>
+                    <div class="story-text">${story.story}</div>
+                    <div class="questions">
+                        <h3>💬 Discussion Questions:</h3>
+                        ${story.questions
+                            .map(
+                                (q, i) => `
+                            <div class="question">${i + 1}. ${q}</div>
+                        `,
+                            )
+                            .join("")}
+                    </div>
+                </div>
+            `
+                    : `<div class="story-card"><h2>Story for Set ${currentSet + 1}</h2><p>Add story data in stories.json</p></div>`;
+
+                const tf = trueFalseData[currentSet];
+                const tfHTML = tf
+                    ? `
+                <div class="true-false">
+                    <h2 style="color: #667eea; margin-bottom: 25px;">✓✗ True or False Activity</h2>
+                    ${tf
+                        .map(
+                            (item, i) => `
+                        <div class="tf-item">
+                            <div class="tf-statement"><strong>${i + 1}.</strong> ${item.q}</div>
+                            <div class="tf-buttons">
+                                <button class="tf-btn true" onclick="checkAnswer(${i}, true)">TRUE</button>
+                                <button class="tf-btn false" onclick="checkAnswer(${i}, false)">FALSE</button>
+                            </div>
+                            <div class="answer" id="answer${i}"></div>
+                        </div>
+                    `,
+                        )
+                        .join("")}
+                </div>
+            `
+                    : `<div class="true-false"><h2>True/False for Set ${currentSet + 1}</h2><p>Add T/F data in truefalse.json</p></div>`;
+
+                const grammar = grammarData[currentSet];
+                const grammarHTML = grammar
+                    ? `
+                <div class="grammar-box">
+                    <h3>📝 ${grammar.rule}</h3>
+                    ${grammar.examples
+                        .map(
+                            (ex) => `
+                        <div class="grammar-example">• ${ex}</div>
+                    `,
+                        )
+                        .join("")}
+
+                </div>
+            `
+                    : `<div class="grammar-box"><h3>Grammar for Set ${currentSet + 1}</h3><p>Add grammar data in grammar.json</p></div>`;
+
+                document.getElementById("vocabSection").innerHTML = vocabHTML;
+                document.getElementById("storySection").innerHTML = storyHTML;
+                document.getElementById("trueFalseSection").innerHTML = tfHTML;
+                document.getElementById("grammarSection").innerHTML =
+                    grammarHTML;
+            }
+
+            function checkAnswer(index, userAnswer) {
+                const answerDiv = document.getElementById(`answer${index}`);
+                const correctAnswer = trueFalseData[currentSet][index].a;
+                const isCorrect =
+                    (userAnswer && correctAnswer.startsWith("T")) ||
+                    (!userAnswer && correctAnswer.startsWith("F"));
+
+                answerDiv.className =
+                    "answer show " + (isCorrect ? "correct" : "incorrect");
+                answerDiv.innerHTML = isCorrect
+                    ? `<strong>✓ Correct!</strong> ${correctAnswer}`
+                    : `<strong>✗ Not quite.</strong> Answer: ${correctAnswer}`;
+            }
+
+            loadData();
+        </script>
+    </body>
+</html>

@@ -1,0 +1,586 @@
+[
+  {
+    "title": "The Lie Chain",
+    "words": [
+      {
+        "word": "Lie",
+        "type": "Verb",
+        "def": "To say something that is not true"
+      },
+      {
+        "word": "Catch",
+        "type": "Verb",
+        "def": "To discover someone doing something wrong"
+      },
+      {
+        "word": "Trust",
+        "type": "Noun/Verb",
+        "def": "Believing someone won't hurt you"
+      }
+    ]
+  },
+  {
+    "title": "The Jealousy Chain",
+    "words": [
+      {
+        "word": "Jealous",
+        "type": "Adjective",
+        "def": "You don't like when your partner gives attention to others"
+      },
+      {
+        "word": "Insecure",
+        "type": "Adjective",
+        "def": "You feel not good enough"
+      },
+      {
+        "word": "Check",
+        "type": "Verb",
+        "def": "To look at someone's phone/messages secretly"
+      }
+    ]
+  },
+  {
+    "title": "The Neglect Chain",
+    "words": [
+      {
+        "word": "Ignore",
+        "type": "Verb",
+        "def": "To not pay attention to someone on purpose"
+      },
+      {
+        "word": "Hurt",
+        "type": "Verb/Adjective",
+        "def": "To make someone feel emotional pain / feeling pain"
+      },
+      {
+        "word": "Distance",
+        "type": "Verb/Noun",
+        "def": "To pull away emotionally / emotional space between people"
+      }
+    ]
+  },
+  {
+    "title": "The Betrayal Chain",
+    "words": [
+      {
+        "word": "Cheat",
+        "type": "Verb",
+        "def": "To be romantically involved with someone else while in a relationship"
+      },
+      {
+        "word": "Find out",
+        "type": "Phrasal Verb",
+        "def": "To discover the truth about something"
+      },
+      {
+        "word": "Break up",
+        "type": "Phrasal Verb",
+        "def": "To end a romantic relationship"
+      }
+    ]
+  },
+  {
+    "title": "The Pressure Chain",
+    "words": [
+      {
+        "word": "Pressure",
+        "type": "Verb/Noun",
+        "def": "To make someone do something they don't want / the feeling of being forced"
+      },
+      {
+        "word": "Overwhelmed",
+        "type": "Adjective",
+        "def": "Having too many feelings or things to handle"
+      },
+      {
+        "word": "Push away",
+        "type": "Phrasal Verb",
+        "def": "To reject someone or make them leave"
+      }
+    ]
+  },
+  {
+    "title": "The Criticism Chain",
+    "words": [
+      {
+        "word": "Criticize",
+        "type": "Verb",
+        "def": "To say negative things about someone"
+      },
+      {
+        "word": "Defensive",
+        "type": "Adjective",
+        "def": "Protecting yourself when you feel attacked"
+      },
+      {
+        "word": "Shut down",
+        "type": "Phrasal Verb",
+        "def": "To stop communicating or showing emotions"
+      }
+    ]
+  },
+  {
+    "title": "The Mistake Chain",
+    "words": [
+      { "word": "Mistake", "type": "Noun", "def": "Something wrong you did" },
+      { "word": "Apologize", "type": "Verb", "def": "To say sorry" },
+      {
+        "word": "Forgive",
+        "type": "Verb",
+        "def": "To stop being angry at someone"
+      }
+    ]
+  },
+  {
+    "title": "The Communication Chain",
+    "words": [
+      {
+        "word": "Misunderstand",
+        "type": "Verb",
+        "def": "To think someone means something different than what they said"
+      },
+      {
+        "word": "Clarify",
+        "type": "Verb",
+        "def": "To explain something clearly to avoid confusion"
+      },
+      { "word": "Resolve", "type": "Verb", "def": "To fix or solve a problem" }
+    ]
+  },
+  {
+    "title": "The Conflict Escalation Chain",
+    "words": [
+      {
+        "word": "Disagree",
+        "type": "Verb",
+        "def": "To have a different opinion"
+      },
+      {
+        "word": "Argue",
+        "type": "Verb",
+        "def": "To disagree strongly with loud voices"
+      },
+      {
+        "word": "Fight",
+        "type": "Verb/Noun",
+        "def": "A serious disagreement with anger"
+      }
+    ]
+  },
+  {
+    "title": "The Distance Chain",
+    "words": [
+      {
+        "word": "Avoid",
+        "type": "Verb",
+        "def": "To stay away from someone on purpose"
+      },
+      {
+        "word": "Wonder",
+        "type": "Verb",
+        "def": "To think about and question why something is happening"
+      },
+      {
+        "word": "Drift apart",
+        "type": "Phrasal Verb",
+        "def": "To slowly become less close over time"
+      }
+    ]
+  },
+  {
+    "title": "The Reunion Chain",
+    "words": [
+      {
+        "word": "Miss",
+        "type": "Verb",
+        "def": "Feel sad because someone isn't with you"
+      },
+      {
+        "word": "Reach out",
+        "type": "Phrasal Verb",
+        "def": "To contact someone after time apart"
+      },
+      {
+        "word": "Reconnect",
+        "type": "Verb",
+        "def": "To become close again after being apart"
+      }
+    ]
+  },
+  {
+    "title": "The Commitment Chain",
+    "words": [
+      {
+        "word": "Date",
+        "type": "Verb",
+        "def": "To go out romantically with someone regularly"
+      },
+      {
+        "word": "Exclusive",
+        "type": "Adjective",
+        "def": "Only dating each other, no one else"
+      },
+      {
+        "word": "Commit",
+        "type": "Verb",
+        "def": "To make a serious promise to stay together"
+      }
+    ]
+  },
+  {
+    "title": "The Resentment Chain",
+    "words": [
+      {
+        "word": "Sacrifice",
+        "type": "Verb/Noun",
+        "def": "To give up something important for someone"
+      },
+      {
+        "word": "Unappreciated",
+        "type": "Adjective",
+        "def": "Feeling like no one values what you do"
+      },
+      {
+        "word": "Resent",
+        "type": "Verb",
+        "def": "To feel angry about something over time"
+      }
+    ]
+  },
+  {
+    "title": "The Boundary Chain",
+    "words": [
+      {
+        "word": "Boundary",
+        "type": "Noun",
+        "def": "A limit about what is okay and not okay"
+      },
+      {
+        "word": "Cross",
+        "type": "Verb",
+        "def": "To go past someone's limit/rule"
+      },
+      {
+        "word": "Disrespect",
+        "type": "Verb/Noun",
+        "def": "To treat someone badly or not care about their feelings"
+      }
+    ]
+  },
+  {
+    "title": "The Recovery Chain",
+    "words": [
+      {
+        "word": "Heal",
+        "type": "Verb",
+        "def": "To feel better after being hurt emotionally"
+      },
+      {
+        "word": "Learn",
+        "type": "Verb",
+        "def": "To gain knowledge from experience"
+      },
+      {
+        "word": "Grow",
+        "type": "Verb",
+        "def": "To become better or more mature"
+      }
+    ]
+  },
+  {
+    "title": "The Assumption Chain",
+    "words": [
+      {
+        "word": "Assume",
+        "type": "Verb",
+        "def": "To believe something is true without proof"
+      },
+      {
+        "word": "Accuse",
+        "type": "Verb",
+        "def": "To say someone did something wrong"
+      },
+      {
+        "word": "Offend",
+        "type": "Verb",
+        "def": "To hurt someone's feelings or make them angry"
+      }
+    ]
+  },
+  {
+    "title": "The Attention Chain",
+    "words": [
+      {
+        "word": "Crave",
+        "type": "Verb",
+        "def": "To want something very badly"
+      },
+      {
+        "word": "Seek",
+        "type": "Verb",
+        "def": "To look for or try to get something"
+      },
+      {
+        "word": "Validate",
+        "type": "Verb",
+        "def": "To make someone feel their feelings are real and okay"
+      }
+    ]
+  },
+  {
+    "title": "The Comparison Chain",
+    "words": [
+      {
+        "word": "Compare",
+        "type": "Verb",
+        "def": "To look at differences between two things/people"
+      },
+      {
+        "word": "Inadequate",
+        "type": "Adjective",
+        "def": "Feeling like you're not good enough"
+      },
+      {
+        "word": "Compete",
+        "type": "Verb",
+        "def": "To try to be better than someone else"
+      }
+    ]
+  },
+  {
+    "title": "The Exposure Chain",
+    "words": [
+      { "word": "Hide", "type": "Verb", "def": "To keep something secret" },
+      {
+        "word": "Reveal",
+        "type": "Verb",
+        "def": "To show or tell something that was secret"
+      },
+      {
+        "word": "Confront",
+        "type": "Verb",
+        "def": "To directly face someone about a problem"
+      }
+    ]
+  },
+  {
+    "title": "The Obsession Chain",
+    "words": [
+      {
+        "word": "Obsess",
+        "type": "Verb",
+        "def": "To think about something constantly"
+      },
+      {
+        "word": "Stalk",
+        "type": "Verb",
+        "def": "To follow or watch someone too much (online or real life)"
+      },
+      {
+        "word": "Creep out",
+        "type": "Phrasal Verb",
+        "def": "To make someone feel uncomfortable or scared"
+      }
+    ]
+  },
+  {
+    "title": "The Gaslighting Chain",
+    "words": [
+      {
+        "word": "Deny",
+        "type": "Verb",
+        "def": "To say something didn't happen"
+      },
+      {
+        "word": "Doubt",
+        "type": "Verb/Noun",
+        "def": "To not be sure about something / uncertainty"
+      },
+      {
+        "word": "Question",
+        "type": "Verb",
+        "def": "To wonder if something is true, especially about yourself"
+      }
+    ]
+  },
+  {
+    "title": "The Rebound Chain",
+    "words": [
+      {
+        "word": "Heartbroken",
+        "type": "Adjective",
+        "def": "Very sad after a relationship ends"
+      },
+      {
+        "word": "Rebound",
+        "type": "Verb/Noun",
+        "def": "To quickly date someone after a breakup / the person you date"
+      },
+      {
+        "word": "Use",
+        "type": "Verb",
+        "def": "To treat someone as a tool, not caring about their feelings"
+      }
+    ]
+  },
+  {
+    "title": "The Stonewalling Chain",
+    "words": [
+      {
+        "word": "Nag",
+        "type": "Verb",
+        "def": "To complain or ask for something repeatedly"
+      },
+      {
+        "word": "Withdraw",
+        "type": "Verb",
+        "def": "To pull back emotionally or physically"
+      },
+      {
+        "word": "Disconnect",
+        "type": "Verb",
+        "def": "To lose emotional connection"
+      }
+    ]
+  },
+  {
+    "title": "The Expectation Chain",
+    "words": [
+      {
+        "word": "Expect",
+        "type": "Verb",
+        "def": "To think something will happen"
+      },
+      {
+        "word": "Disappoint",
+        "type": "Verb",
+        "def": "To make someone sad because you didn't meet their expectations"
+      },
+      {
+        "word": "Let down",
+        "type": "Phrasal Verb",
+        "def": "To fail someone who trusted or counted on you"
+      }
+    ]
+  },
+  {
+    "title": "The Codependency Chain",
+    "words": [
+      {
+        "word": "Enable",
+        "type": "Verb",
+        "def": "To make it easier for someone to continue bad behavior"
+      },
+      {
+        "word": "Depend",
+        "type": "Verb",
+        "def": "To need someone for everything"
+      },
+      {
+        "word": "Lose yourself",
+        "type": "Phrase",
+        "def": "To forget who you are because of someone else"
+      }
+    ]
+  },
+  {
+    "title": "The Grudge Chain",
+    "words": [
+      {
+        "word": "Wrong",
+        "type": "Verb/Noun",
+        "def": "To hurt someone / something bad someone did to you"
+      },
+      {
+        "word": "Hold a grudge",
+        "type": "Phrase",
+        "def": "To stay angry at someone for a long time"
+      },
+      {
+        "word": "Bitter",
+        "type": "Adjective",
+        "def": "Angry and unhappy for a long time about the past"
+      }
+    ]
+  },
+  {
+    "title": "The Settling Chain",
+    "words": [
+      {
+        "word": "Settle",
+        "type": "Verb",
+        "def": "To accept something less than what you want"
+      },
+      {
+        "word": "Compromise",
+        "type": "Verb",
+        "def": "To give up something to make both people happy"
+      },
+      {
+        "word": "Regret",
+        "type": "Verb/Noun",
+        "def": "To feel sorry about a decision you made"
+      }
+    ]
+  },
+  {
+    "title": "The Vulnerability Chain",
+    "words": [
+      {
+        "word": "Open up",
+        "type": "Phrasal Verb",
+        "def": "To share your true feelings"
+      },
+      {
+        "word": "Vulnerable",
+        "type": "Adjective",
+        "def": "Easily hurt emotionally, exposing your true self"
+      },
+      {
+        "word": "Connect",
+        "type": "Verb",
+        "def": "To feel emotionally close to someone"
+      }
+    ]
+  },
+  {
+    "title": "The Pettiness Chain",
+    "words": [
+      {
+        "word": "Petty",
+        "type": "Adjective",
+        "def": "Caring too much about small, unimportant things"
+      },
+      {
+        "word": "Blow up",
+        "type": "Phrasal Verb",
+        "def": "To suddenly get very angry about something"
+      },
+      {
+        "word": "Overreact",
+        "type": "Verb",
+        "def": "To react more strongly than the situation deserves"
+      }
+    ]
+  },
+  {
+    "title": "The Healing Chain",
+    "words": [
+      {
+        "word": "Let go",
+        "type": "Phrasal Verb",
+        "def": "To stop holding onto the past"
+      },
+      {
+        "word": "Accept",
+        "type": "Verb",
+        "def": "To be okay with something even if you don't like it"
+      },
+      {
+        "word": "Start over",
+        "type": "Phrasal Verb",
+        "def": "To begin again fresh"
+      }
+    ]
+  }
+]

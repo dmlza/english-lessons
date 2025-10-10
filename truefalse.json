@@ -1,0 +1,593 @@
+[
+  [
+    {
+      "q": "If someone tells you they're at home, but they're actually at a restaurant, they are lying to you.",
+      "a": "T"
+    },
+    {
+      "q": "When you catch someone doing something wrong, it means you didn't see them.",
+      "a": "F - catch means you DID see them"
+    },
+    {
+      "q": "If you trust someone completely, you check their phone every night.",
+      "a": "F - checking phone shows no trust"
+    },
+    {
+      "q": "A lie is always a big thing, never something small.",
+      "a": "F - lies can be big or small"
+    },
+    {
+      "q": "If someone catches you in a lie, it's easy to trust them again immediately.",
+      "a": "F - trust takes time to rebuild"
+    }
+  ],
+  [
+    {
+      "q": "You feel jealous when your partner ignores you and talks to someone else.",
+      "a": "T"
+    },
+    {
+      "q": "Insecure means you feel very confident about yourself.",
+      "a": "F - opposite meaning"
+    },
+    {
+      "q": "If you check your partner's messages secretly, you probably feel jealous or insecure.",
+      "a": "T"
+    },
+    {
+      "q": "Jealous people always have good reasons to feel that way.",
+      "a": "F/Discuss - sometimes yes, sometimes no"
+    },
+    {
+      "q": "Checking someone's phone shows you trust them.",
+      "a": "F - shows lack of trust"
+    }
+  ],
+  [
+    {
+      "q": "When someone ignores your messages on purpose, they're probably busy or angry.",
+      "a": "T"
+    },
+    {
+      "q": "If someone hurts your feelings, you feel happy.",
+      "a": "F - you feel sad/bad"
+    },
+    {
+      "q": "Distance means to get closer to someone emotionally.",
+      "a": "F - means to pull away"
+    },
+    { "q": "If your partner ignores you, it's normal to feel hurt.", "a": "T" },
+    {
+      "q": "Distance happens quickly in one day.",
+      "a": "F - usually happens slowly over time"
+    }
+  ],
+  [
+    {
+      "q": "Cheating means being romantic with someone else while you're in a relationship.",
+      "a": "T"
+    },
+    {
+      "q": "When you find out something, it means you already knew it before.",
+      "a": "F - means you just discovered it"
+    },
+    {
+      "q": "Breaking up means starting a new relationship.",
+      "a": "F - means ending a relationship"
+    },
+    {
+      "q": "Most people stay together after one person cheats.",
+      "a": "F/Discuss - most break up"
+    },
+    {
+      "q": "If someone cheats, the other person usually finds out immediately.",
+      "a": "F - sometimes takes time to find out"
+    }
+  ],
+  [
+    {
+      "q": "Pressure means to force someone to do something they don't want to do.",
+      "a": "T"
+    },
+    {
+      "q": "If you feel overwhelmed, you feel relaxed and happy.",
+      "a": "F - you feel stressed and too much"
+    },
+    {
+      "q": "Pushing someone away means you want them closer.",
+      "a": "F - you want distance"
+    },
+    {
+      "q": "It's normal to feel overwhelmed when someone pressures you too much.",
+      "a": "T"
+    },
+    {
+      "q": "Pressure in relationships always helps people make good decisions.",
+      "a": "F - usually makes things worse"
+    }
+  ],
+  [
+    {
+      "q": "Criticize means to say negative things about someone or something.",
+      "a": "T"
+    },
+    {
+      "q": "When you're defensive, you agree with everything someone says.",
+      "a": "F - you protect/defend yourself"
+    },
+    {
+      "q": "Shutting down means to stop talking or showing emotions.",
+      "a": "T"
+    },
+    {
+      "q": "Criticism always helps people improve.",
+      "a": "F/Discuss - too much criticism hurts"
+    },
+    {
+      "q": "If someone criticizes you every day, you'll probably become defensive.",
+      "a": "T"
+    }
+  ],
+  [
+    {
+      "q": "A mistake is something wrong you did on purpose.",
+      "a": "F - usually by accident or bad judgment"
+    },
+    { "q": "Apologize means to say sorry.", "a": "T" },
+    {
+      "q": "Forgiving someone means you're still angry at them.",
+      "a": "F - means you stopped being angry"
+    },
+    {
+      "q": "Everyone deserves forgiveness, no matter what they did.",
+      "a": "F/Discuss - depends on the mistake"
+    },
+    {
+      "q": "After someone apologizes, you must forgive them immediately.",
+      "a": "F - forgiveness takes time"
+    }
+  ],
+  [
+    {
+      "q": "Misunderstand means you understood correctly.",
+      "a": "F - means you understood wrong"
+    },
+    {
+      "q": "To clarify means to make something clear and easier to understand.",
+      "a": "T"
+    },
+    {
+      "q": "Resolve means to create more problems.",
+      "a": "F - means to solve/fix problems"
+    },
+    {
+      "q": "Misunderstandings happen more in text messages than face-to-face.",
+      "a": "T - can't see tone/face"
+    },
+    {
+      "q": "If you misunderstand someone, you should just stay quiet.",
+      "a": "F - should clarify"
+    }
+  ],
+  [
+    {
+      "q": "Disagree means you have the exact same opinion as someone.",
+      "a": "F - different opinion"
+    },
+    { "q": "An argument is more serious than a disagreement.", "a": "T" },
+    {
+      "q": "Fighting is the same as disagreeing.",
+      "a": "F - fighting is more serious"
+    },
+    { "q": "All disagreements become fights.", "a": "F - some stay calm" },
+    {
+      "q": "If you argue with someone, it means you hate them.",
+      "a": "F - can argue and still love/care"
+    }
+  ],
+  [
+    { "q": "Avoid means to stay away from someone on purpose.", "a": "T" },
+    {
+      "q": "Wonder means you know the answer to something.",
+      "a": "F - means you're thinking/questioning"
+    },
+    {
+      "q": "Drifting apart happens suddenly in one day.",
+      "a": "F - happens slowly over time"
+    },
+    {
+      "q": "If your partner avoids you, it's a good sign for the relationship.",
+      "a": "F - bad sign"
+    },
+    {
+      "q": "Couples can drift apart even if they still live together.",
+      "a": "T"
+    }
+  ],
+  [
+    {
+      "q": "Missing someone means you're happy they're not around.",
+      "a": "F - you're sad they're gone"
+    },
+    {
+      "q": "Reaching out means contacting someone after time apart.",
+      "a": "T"
+    },
+    {
+      "q": "Reconnect means to become close again after being apart.",
+      "a": "T"
+    },
+    {
+      "q": "You can only reconnect with someone if you date them again.",
+      "a": "F - can reconnect as friends"
+    },
+    {
+      "q": "Missing someone always means you should get back together.",
+      "a": "F/Discuss - depends"
+    }
+  ],
+  [
+    {
+      "q": "Dating casually means you're very serious about the relationship.",
+      "a": "F - not serious yet"
+    },
+    { "q": "Exclusive means you only date each other, no one else.", "a": "T" },
+    {
+      "q": "Commitment means making a serious promise to stay together.",
+      "a": "T"
+    },
+    {
+      "q": "You can be exclusive without being committed.",
+      "a": "T/Discuss - yes, different levels"
+    },
+    {
+      "q": "Everyone who dates becomes exclusive.",
+      "a": "F - some stay casual"
+    }
+  ],
+  [
+    {
+      "q": "Sacrifice means to give up something important for someone else.",
+      "a": "T"
+    },
+    {
+      "q": "Unappreciated means people thank you all the time.",
+      "a": "F - means no one thanks you"
+    },
+    {
+      "q": "Resent means to feel happy about something you did.",
+      "a": "F - means to feel angry over time"
+    },
+    {
+      "q": "Small sacrifices never lead to resentment.",
+      "a": "F - can build up over time"
+    },
+    {
+      "q": "If you feel unappreciated, you should just stay quiet forever.",
+      "a": "F - should communicate"
+    }
+  ],
+  [
+    {
+      "q": "A boundary is a rule or limit about what's okay and not okay.",
+      "a": "T"
+    },
+    {
+      "q": "Crossing a boundary means respecting someone's rules.",
+      "a": "F - means breaking their rules"
+    },
+    {
+      "q": "Disrespect means to treat someone badly or ignore their feelings.",
+      "a": "T"
+    },
+    {
+      "q": "Everyone has the same boundaries in relationships.",
+      "a": "F - everyone is different"
+    },
+    {
+      "q": "If someone crosses your boundary once, you should immediately break up.",
+      "a": "F/Discuss - depends how serious"
+    }
+  ],
+  [
+    {
+      "q": "Heal means to feel better after being hurt emotionally.",
+      "a": "T"
+    },
+    { "q": "Learn means to gain knowledge from experience.", "a": "T" },
+    {
+      "q": "Grow means to become worse as a person.",
+      "a": "F - means to become better/more mature"
+    },
+    { "q": "You can heal from a breakup in one day.", "a": "F - takes time" },
+    {
+      "q": "Everyone grows after a painful experience.",
+      "a": "F/Discuss - only if you learn from it"
+    }
+  ],
+  [
+    {
+      "q": "Assume means to believe something is true with proof.",
+      "a": "F - WITHOUT proof"
+    },
+    { "q": "Accuse means to say someone did something wrong.", "a": "T" },
+    {
+      "q": "Offend means to make someone feel good.",
+      "a": "F - means to hurt feelings/make angry"
+    },
+    { "q": "Assumptions are always correct.", "a": "F - often wrong" },
+    {
+      "q": "If you accuse someone wrongly, they'll probably feel offended.",
+      "a": "T"
+    }
+  ],
+  [
+    { "q": "Crave means to want something very badly.", "a": "T" },
+    {
+      "q": "Seek means to avoid looking for something.",
+      "a": "F - means to look for/try to get"
+    },
+    {
+      "q": "Validate means to tell someone their feelings don't matter.",
+      "a": "F - means to show feelings are real/okay"
+    },
+    {
+      "q": "Everyone craves the same amount of attention.",
+      "a": "F - everyone is different"
+    },
+    {
+      "q": "Seeking attention is always bad.",
+      "a": "F/Discuss - depends how you do it"
+    }
+  ],
+  [
+    {
+      "q": "Compare means to look at differences between two things or people.",
+      "a": "T"
+    },
+    {
+      "q": "Inadequate means feeling like you're good enough.",
+      "a": "F - means NOT good enough"
+    },
+    { "q": "Compete means to try to be better than someone.", "a": "T" },
+    {
+      "q": "Comparing yourself to others always makes you feel good.",
+      "a": "F - usually makes you feel bad"
+    },
+    {
+      "q": "If you feel inadequate, you might try to compete with others.",
+      "a": "T"
+    }
+  ],
+  [
+    { "q": "Hide means to keep something secret.", "a": "T" },
+    {
+      "q": "Reveal means to hide something better.",
+      "a": "F - means to show/tell a secret"
+    },
+    {
+      "q": "Confront means to directly face someone about a problem.",
+      "a": "T"
+    },
+    {
+      "q": "Secrets always stay hidden forever.",
+      "a": "F - often get revealed"
+    },
+    {
+      "q": "Confronting someone is always easy and comfortable.",
+      "a": "F - usually difficult"
+    }
+  ],
+  [
+    {
+      "q": "Obsess means to think about something or someone constantly.",
+      "a": "T"
+    },
+    {
+      "q": "Stalking someone on social media is a normal way to show love.",
+      "a": "F - it's creepy/unhealthy"
+    },
+    {
+      "q": "Creep out means to make someone feel comfortable.",
+      "a": "F - means to make uncomfortable/scared"
+    },
+    {
+      "q": "Texting someone 50 times a day shows healthy interest.",
+      "a": "F - shows obsession"
+    },
+    {
+      "q": "If someone is creeped out by your behavior, you should do it more.",
+      "a": "F - should stop immediately"
+    }
+  ],
+  [
+    {
+      "q": "Deny means to say something didn't happen or isn't true.",
+      "a": "T"
+    },
+    {
+      "q": "Doubt means to be 100% sure about something.",
+      "a": "F - means to NOT be sure"
+    },
+    { "q": "Question means to wonder if something is true.", "a": "T" },
+    {
+      "q": "If someone denies things they actually said, it's normal to doubt yourself.",
+      "a": "T"
+    },
+    {
+      "q": "Gaslighting is a healthy communication style.",
+      "a": "F - it's manipulative and harmful"
+    }
+  ],
+  [
+    {
+      "q": "Heartbroken means very happy after a relationship ends.",
+      "a": "F - means very sad"
+    },
+    { "q": "A rebound is someone you date quickly after a breakup.", "a": "T" },
+    {
+      "q": "Using someone means treating them with respect.",
+      "a": "F - means treating them as a tool"
+    },
+    {
+      "q": "Rebound relationships usually last forever.",
+      "a": "F - usually short-term"
+    },
+    {
+      "q": "It's okay to use someone to forget your ex.",
+      "a": "F - it's unfair to them"
+    }
+  ],
+  [
+    { "q": "Nag means to complain or ask for something repeatedly.", "a": "T" },
+    {
+      "q": "Withdraw means to get more involved emotionally.",
+      "a": "F - means to pull back"
+    },
+    {
+      "q": "Disconnect means to lose emotional connection with someone.",
+      "a": "T"
+    },
+    {
+      "q": "Nagging someone helps them want to do things faster.",
+      "a": "F - usually makes them resist more"
+    },
+    {
+      "q": "Withdrawing emotionally solves relationship problems.",
+      "a": "F - makes problems worse"
+    }
+  ],
+  [
+    { "q": "Expect means to think something will happen.", "a": "T" },
+    {
+      "q": "Disappoint means to make someone very happy.",
+      "a": "F - means to make someone sad"
+    },
+    {
+      "q": "Let down means to meet or exceed someone's expectations.",
+      "a": "F - means to fail them"
+    },
+    {
+      "q": "All expectations in relationships are realistic.",
+      "a": "F - some are unrealistic"
+    },
+    {
+      "q": "If you expect too much, you'll probably feel disappointed.",
+      "a": "T"
+    }
+  ],
+  [
+    {
+      "q": "Enable means to make it harder for someone to continue bad behavior.",
+      "a": "F - means to make it EASIER"
+    },
+    { "q": "Depend means to need someone for help.", "a": "T" },
+    {
+      "q": "Losing yourself means becoming a stronger, more independent person.",
+      "a": "F - means forgetting who you are"
+    },
+    {
+      "q": "Helping your partner with everything is always good.",
+      "a": "F - can create unhealthy dependence"
+    },
+    {
+      "q": "In codependency, both people are usually healthy and independent.",
+      "a": "F - both become unhealthy"
+    }
+  ],
+  [
+    { "q": "Wrong someone means to hurt or treat them badly.", "a": "T" },
+    {
+      "q": "Holding a grudge means you forgave someone quickly.",
+      "a": "F - means staying angry for long time"
+    },
+    {
+      "q": "Bitter means happy and positive about life.",
+      "a": "F - means angry and unhappy"
+    },
+    {
+      "q": "Holding grudges makes relationships better.",
+      "a": "F - makes relationships worse"
+    },
+    { "q": "Some people hold grudges for years or even decades.", "a": "T" }
+  ],
+  [
+    {
+      "q": "Settle means to accept something less than what you want.",
+      "a": "T"
+    },
+    {
+      "q": "Compromise means both people give up something to be fair.",
+      "a": "T"
+    },
+    {
+      "q": "Settling and compromising are exactly the same thing.",
+      "a": "F - settling is one-sided, compromise is mutual"
+    },
+    {
+      "q": "Regret means to feel happy about your past decisions.",
+      "a": "F - means to feel sorry/wish you chose differently"
+    },
+    {
+      "q": "People who settle usually feel happy about it later.",
+      "a": "F - usually regret it"
+    }
+  ],
+  [
+    {
+      "q": "Open up means to share your true feelings with someone.",
+      "a": "T"
+    },
+    {
+      "q": "Vulnerable means you're strong and can't be hurt.",
+      "a": "F - means you can be hurt easily"
+    },
+    { "q": "Connect means to feel emotionally close to someone.", "a": "T" },
+    {
+      "q": "Being vulnerable is always a sign of weakness.",
+      "a": "F - it takes strength"
+    },
+    { "q": "Opening up helps people connect on a deeper level.", "a": "T" }
+  ],
+  [
+    {
+      "q": "Petty means caring about important, big things.",
+      "a": "F - means caring about small, unimportant things"
+    },
+    { "q": "Blow up means to suddenly get very angry.", "a": "T" },
+    {
+      "q": "Overreact means to react appropriately to a situation.",
+      "a": "F - means to react too strongly"
+    },
+    {
+      "q": "Petty behavior usually makes relationships stronger.",
+      "a": "F - makes them weaker"
+    },
+    {
+      "q": "If someone overreacts, it means the problem was actually very serious.",
+      "a": "F/Discuss - usually means problem was small"
+    }
+  ],
+  [
+    {
+      "q": "Let go means to hold onto the past tightly.",
+      "a": "F - means to stop holding onto past"
+    },
+    {
+      "q": "Accept means to be okay with something even if you don't like it.",
+      "a": "T"
+    },
+    {
+      "q": "Start over means to continue doing the exact same thing.",
+      "a": "F - means to begin fresh/new"
+    },
+    {
+      "q": "Letting go is easy and happens quickly.",
+      "a": "F - usually difficult and takes time"
+    },
+    {
+      "q": "You must forget everything to start over.",
+      "a": "F - you remember but don't let it control you"
+    }
+  ]
+]

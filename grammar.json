@@ -1,0 +1,242 @@
+[
+  {
+    "rule": "EXPRESSING EMOTIONS - 'Makes me feel' + adjective",
+    "examples": [
+      "When he ignores me, it makes me feel sad",
+      "Your words make me feel happy",
+      "Lying makes me feel angry"
+    ]
+  },
+  {
+    "rule": "EXPRESSING EMOTIONS - 'Feel like' + sentence",
+    "examples": [
+      "I feel like you don't love me anymore",
+      "She feels like he's hiding something",
+      "Do you feel like I'm jealous?"
+    ]
+  },
+  {
+    "rule": "CAUSE & EFFECT - 'Because' (reason first)",
+    "examples": [
+      "I'm angry because he lied",
+      "She left because he cheated",
+      "Why are you jealous? Because he talks to his ex"
+    ]
+  },
+  {
+    "rule": "CAUSE & EFFECT - 'So' (result after)",
+    "examples": [
+      "He lied, so I'm angry",
+      "She felt insecure, so she checked his phone",
+      "We argued, so now we're not talking"
+    ]
+  },
+  {
+    "rule": "HYPOTHETICAL - Second Conditional 'If + past, would + base verb'",
+    "examples": [
+      "If he cheated, I would leave him",
+      "If she apologized, would you forgive her?",
+      "What would you do if your partner lied?"
+    ]
+  },
+  {
+    "rule": "GIVING OPINIONS & ADVICE - 'Should/Shouldn't' + base verb",
+    "examples": [
+      "You should apologize to her",
+      "He shouldn't talk to his ex",
+      "Should I forgive him?"
+    ]
+  },
+  {
+    "rule": "GIVING OPINIONS & ADVICE - 'If I were you, I would...'",
+    "examples": [
+      "If I were you, I would talk to him",
+      "If I were you, I wouldn't check his phone",
+      "What would you do if you were me?"
+    ]
+  },
+  {
+    "rule": "TALKING ABOUT EXPERIENCES - Present Perfect 'Have/Has' + past participle",
+    "examples": [
+      "Have you ever felt jealous?",
+      "I've never cheated on anyone",
+      "She has broken up with him three times"
+    ]
+  },
+  {
+    "rule": "TALKING ABOUT EXPERIENCES - 'Used to' + base verb",
+    "examples": [
+      "I used to be very jealous",
+      "We used to fight every day",
+      "Did you use to trust him?"
+    ]
+  },
+  {
+    "rule": "CAUSE & EFFECT - 'That's why' (explaining result)",
+    "examples": [
+      "He never listens. That's why I'm frustrated",
+      "She doesn't trust me. That's why she checks my phone",
+      "We disagree about everything. That's why we fight"
+    ]
+  },
+  {
+    "rule": "HYPOTHETICAL - 'Would rather' + base verb",
+    "examples": [
+      "I would rather be single than jealous",
+      "Would you rather argue or ignore the problem?",
+      "She'd rather break up than forgive him"
+    ]
+  },
+  {
+    "rule": "HYPOTHETICAL - 'Wish' + past tense",
+    "examples": [
+      "I wish I could trust him",
+      "I wish we didn't fight so much",
+      "Do you wish you were still together?"
+    ]
+  },
+  {
+    "rule": "COMPARISONS - Comparative adjectives (more/-er + than)",
+    "examples": [
+      "Jealousy is worse than insecurity",
+      "He's more faithful than my ex",
+      "Is love more important than trust?"
+    ]
+  },
+  {
+    "rule": "COMPARISONS - 'As...as' (equality)",
+    "examples": [
+      "She's as jealous as I am",
+      "He's not as loyal as he says",
+      "Are you as committed as your partner?"
+    ]
+  },
+  {
+    "rule": "COMPARISONS - Superlatives (most/-est)",
+    "examples": [
+      "Trust is the most important thing in relationships",
+      "That was the worst fight we've ever had",
+      "He's the best boyfriend I've had"
+    ]
+  },
+  {
+    "rule": "REPORTED SPEECH - 'Said (that)' + statement",
+    "examples": [
+      "He said that he loved me",
+      "She said that she was sorry",
+      "They said that we needed to talk"
+    ]
+  },
+  {
+    "rule": "REPORTED SPEECH - 'Told me (that)' + statement",
+    "examples": [
+      "He told me that he would change",
+      "She told me that I was too jealous",
+      "My friend told me that I should leave him"
+    ]
+  },
+  {
+    "rule": "EXPRESSING FREQUENCY - Adverbs (always, usually, sometimes, never)",
+    "examples": [
+      "He always ignores my messages",
+      "We sometimes argue about money",
+      "I never check his phone"
+    ]
+  },
+  {
+    "rule": "EXPRESSING FREQUENCY - 'Every time' + sentence",
+    "examples": [
+      "Every time we talk, we fight",
+      "Every time he sees his ex, I feel jealous",
+      "Do you argue every time you're together?"
+    ]
+  },
+  {
+    "rule": "EXPRESSING FREQUENCY - 'Keep + verb-ing'",
+    "examples": [
+      "He keeps lying to me",
+      "Why do you keep checking my phone?",
+      "She keeps talking about her ex"
+    ]
+  },
+  {
+    "rule": "OBLIGATIONS - 'Have to / Must' + base verb",
+    "examples": [
+      "You have to communicate in relationships",
+      "We must trust each other",
+      "Do I have to apologize?"
+    ]
+  },
+  {
+    "rule": "OBLIGATIONS - 'Don't have to / Don't need to'",
+    "examples": [
+      "You don't have to check my phone",
+      "She doesn't need to know everything",
+      "Do we have to talk about this now?"
+    ]
+  },
+  {
+    "rule": "PREFERENCES - 'Like / Don't like' + verb-ing",
+    "examples": [
+      "I don't like arguing with you",
+      "She likes spending time alone",
+      "Do you like talking about your feelings?"
+    ]
+  },
+  {
+    "rule": "PREFERENCES - 'Prefer' + verb-ing / noun",
+    "examples": [
+      "I prefer talking instead of texting",
+      "He prefers being single",
+      "Would you prefer to break up?"
+    ]
+  },
+  {
+    "rule": "POSSIBILITY - 'Might / May / Could' + base verb",
+    "examples": [
+      "He might be cheating on me",
+      "She may not forgive you",
+      "Could this be a misunderstanding?"
+    ]
+  },
+  {
+    "rule": "POSSIBILITY - 'Must' + base verb (strong belief)",
+    "examples": [
+      "He must love you if he apologized",
+      "She must be jealous",
+      "You must be joking!"
+    ]
+  },
+  {
+    "rule": "FUTURE PLANS - 'Going to' + base verb",
+    "examples": [
+      "I'm going to break up with him",
+      "We're going to get married next year",
+      "Are you going to apologize?"
+    ]
+  },
+  {
+    "rule": "FUTURE PLANS - 'Will' + base verb (promise/decision)",
+    "examples": [
+      "I will always love you",
+      "He won't cheat again",
+      "Will you forgive me?"
+    ]
+  },
+  {
+    "rule": "EXPRESSING EMOTIONS - 'It makes me' + verb",
+    "examples": [
+      "It makes me cry when we fight",
+      "It makes me worry when you don't reply",
+      "Does it make you smile when I call?"
+    ]
+  },
+  {
+    "rule": "GIVING OPINIONS - 'It's important to' + base verb",
+    "examples": [
+      "It's important to communicate in relationships",
+      "It's important to trust your partner",
+      "Is it important to forgive mistakes?"
+    ]
+  }
+]
