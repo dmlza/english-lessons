@@ -506,22 +506,50 @@
                 const vocab = vocabData[currentSet];
                 const vocabHTML = vocab
                     ? `
-                <div class="vocab-card">
-                    <h2 style="margin-bottom: 25px; font-size: 2em;">${vocab.title}</h2>
-                    ${vocab.words
-                        .map(
-                            (w) => `
-                        <div class="vocab-item">
-                            <h3>${w.word}</h3>
-                            <div class="type">(${w.type})</div>
-                            <div class="definition">${w.def}</div>
+                    <div style="display: grid; grid-template-columns: 2fr 1fr; gap: 20px;">
+                        <div class="vocab-card">
+                            <h2 style="margin-bottom: 25px; font-size: 2em;">${vocab.title}</h2>
+                            ${vocab.words
+                                .map(
+                                    (w) => `
+                                <div class="vocab-item">
+                                    <h3>${w.word}</h3>
+                                    <div class="type">(${w.type})</div>
+                                    <div class="definition">${w.def}</div>
+                                </div>
+                            `,
+                                )
+                                .join("")}
                         </div>
-                    `,
-                        )
-                        .join("")}
-                </div>
-            `
-                    : `<div class="vocab-card"><h2>SET ${currentSet + 1}</h2><p style="font-size: 1.2em;">Add vocabulary data for this set in vocab.json</p></div>`;
+
+                        <div style="background: white; padding: 20px; border-radius: 15px; border: 2px solid #667eea;">
+                            <h3 style="color: #667eea; margin-bottom: 15px; text-align: center;">Parts of Speech</h3>
+                            <div style="display: grid; gap: 8px; font-size: 0.9em;">
+                                <div style="background: #e7f3ff; padding: 8px; border-radius: 6px;">
+                                    <strong>Noun:</strong> Person, place, thing
+                                </div>
+                                <div style="background: #ffe7e7; padding: 8px; border-radius: 6px;">
+                                    <strong>Verb:</strong> Action word
+                                </div>
+                                <div style="background: #e7ffe7; padding: 8px; border-radius: 6px;">
+                                    <strong>Adjective:</strong> Describes noun
+                                </div>
+                                <div style="background: #fff3e7; padding: 8px; border-radius: 6px;">
+                                    <strong>Adverb:</strong> Describes verb
+                                </div>
+                                <div style="background: #f3e7ff; padding: 8px; border-radius: 6px;">
+                                    <strong>Phrasal Verb:</strong> Verb + preposition
+                                </div>
+                            </div>
+
+                            <div style="margin-top: 20px;">
+                                <h4 style="color: #667eea; margin-bottom: 10px; font-size: 0.95em;">✏️ Quick Notes:</h4>
+                                <textarea style="width: 100%; height: 80px; padding: 10px; border: 2px solid #e9ecef; border-radius: 8px; font-size: 0.9em; resize: vertical;" placeholder="Type notes here..."></textarea>
+                            </div>
+                        </div>
+                    </div>
+                `
+                    : `<div class="vocab-card"><h2>${vocab.title}</h2><p style="font-size: 1.2em;">Add vocabulary data for this set in vocab.json</p></div>`;
 
                 const story = storiesData[currentSet];
                 const storyHTML = story
