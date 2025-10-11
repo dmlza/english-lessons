@@ -1,5 +1,6 @@
 [
   {
+    "number": 1,
     "story": "Somchai lied to his girlfriend, saying he was working late. She caught him at a somtam stand eating with his friends and posting on Instagram. Now she doesn't trust him, even when he says he's at 7-Eleven.",
     "questions": [
       "What did Somchai lie about?",
@@ -8,6 +9,7 @@
     ]
   },
   {
+    "number": 2,
     "story": "Ploy felt jealous when her boyfriend kept liking his ex's beach photos from Phuket. This made her feel insecure—maybe his ex was prettier in a bikini? Last night, she checked his Line messages while he was in the shower.",
     "questions": [
       "Why did Ploy feel jealous?",
@@ -16,6 +18,7 @@
     ]
   },
   {
+    "number": 3,
     "story": "Arm ignored his girlfriend's messages all day because he was playing ROV with his friends. She felt hurt and posted a sad quote on Facebook. Now she's starting to distance herself and only replies with 'k'.",
     "questions": [
       "Why did Arm ignore his girlfriend?",
@@ -24,6 +27,7 @@
     ]
   },
   {
+    "number": 4,
     "story": "Nat cheated on her boyfriend by going on a date to Siam Paragon with someone from her office. Her friend saw them and found out the truth. They broke up over Line chat—he didn't even do it in person.",
     "questions": [
       "What did Nat do?",
@@ -32,6 +36,7 @@
     ]
   },
   {
+    "number": 5,
     "story": "Tong pressured his girlfriend to meet his entire family at a Chinese New Year dinner after dating only three weeks. She felt overwhelmed—there were 30 relatives asking when they'd get married! She started to push him away after that dinner.",
     "questions": [
       "What did Tong pressure his girlfriend to do?",
@@ -40,6 +45,7 @@
     ]
   },
   {
+    "number": 6,
     "story": "Mint criticized her boyfriend's cooking every time he made pad krapow. He became defensive and said, 'Then you cook!' Now he shuts down and orders GrabFood instead of trying.",
     "questions": [
       "What did Mint criticize?",
@@ -48,6 +54,7 @@
     ]
   },
   {
+    "number": 7,
     "story": "Bank made a mistake and forgot to pick up his girlfriend from the BTS station in the rain. He apologized by buying her bubble tea and mango sticky rice. She forgave him, but made him wait for her in the sun the next day as revenge.",
     "questions": [
       "What mistake did Bank make?",
@@ -56,6 +63,7 @@
     ]
   },
   {
+    "number": 8,
     "story": "They misunderstood each other's tone in Line messages—she thought he was angry, he thought she was breaking up with him. They video called to clarify what they meant. After talking, they resolved the problem and laughed about it.",
     "questions": [
       "What caused the misunderstanding?",
@@ -64,6 +72,7 @@
     ]
   },
   {
+    "number": 9,
     "story": "Maew and Pop disagreed about whether to eat at MK Suki or Shabu Shi. Their disagreement became an argument in the parking lot. Now they fight about who has bad taste in food every weekend.",
     "questions": [
       "What did they disagree about?",
@@ -72,6 +81,7 @@
     ]
   },
   {
+    "number": 10,
     "story": "Kit started to avoid his girlfriend by saying he was 'busy with work' every weekend. She wondered if he was seeing someone else or just bored with her. Slowly, they drifted apart—he didn't even notice when she changed her profile picture.",
     "questions": [
       "What excuse did Kit give?",
@@ -80,6 +90,7 @@
     ]
   },
   {
+    "number": 11,
     "story": "After breaking up, Pim missed her ex-boyfriend, especially his motorcycle that took her everywhere. After two months, she reached out with a 'Happy Birthday' message. They met at a coffee shop in Thonglor and reconnected as friends.",
     "questions": [
       "What did Pim miss most?",
@@ -88,6 +99,7 @@
     ]
   },
   {
+    "number": 12,
     "story": "They dated casually for eight months, meeting only on weekends. Then they decided to be exclusive—no more talking to anyone on dating apps. Last month, he committed by giving her a key to his condo.",
     "questions": [
       "How long did they date casually?",
@@ -96,6 +108,7 @@
     ]
   },
   {
+    "number": 13,
     "story": "She sacrificed her job in Bangkok to move to Chiang Mai for his career. He never said thank you and complained the papaya salad wasn't spicy enough there. She felt unappreciated. Over time, she began to resent him and his picky eating.",
     "questions": [
       "What did she sacrifice?",
@@ -104,6 +117,7 @@
     ]
   },
   {
+    "number": 14,
     "story": "She set a clear boundary: don't post couple photos on Facebook without asking me first. Yesterday, he crossed that boundary by posting an ugly photo of her eating boat noodles. She felt disrespected and untagged herself immediately.",
     "questions": [
       "What was her boundary?",
@@ -112,6 +126,7 @@
     ]
   },
   {
+    "number": 15,
     "story": "After her ex left her for someone with a nicer car, she took time to heal by traveling to Krabi alone. She learned that she didn't need a boyfriend to be happy. Through solo travel, she grew more confident and independent.",
     "questions": [
       "Why did her ex leave her?",
@@ -120,6 +135,7 @@
     ]
   },
   {
+    "number": 16,
     "story": "He saw a guy's jacket in his girlfriend's car and assumed she was cheating. He accused her of lying about working late. She was offended—the jacket belonged to her brother who she drove to the airport!",
     "questions": [
       "What did he see in the car?",
@@ -128,6 +144,7 @@
     ]
   },
   {
+    "number": 17,
     "story": "She craved compliments and posted 15 selfies per day on Instagram. She started seeking attention by replying to every guy who DMed her. Her boyfriend refused to validate this behavior and told her to get real friends.",
     "questions": [
       "How many selfies did she post daily?",
@@ -136,6 +153,7 @@
     ]
   },
   {
+    "number": 18,
     "story": "He constantly compared himself to his girlfriend's ex who drove a BMW. This made him feel inadequate about his old Honda Wave. He started trying to compete by borrowing money to buy expensive sneakers he couldn't afford.",
     "questions": [
       "What did the ex drive?",
@@ -144,6 +162,7 @@
     ]
   },
   {
+    "number": 19,
     "story": "He hid his Line conversations with his 'female friend' by using a secret folder. His girlfriend found the folder when borrowing his phone and the truth was revealed. She confronted him at his favorite khao man gai restaurant in front of everyone.",
     "questions": [
       "What did he hide?",
@@ -152,6 +171,7 @@
     ]
   },
   {
+    "number": 20,
     "story": "After one coffee date, he obsessed over her and sent 'Good morning' messages at 5am every day. He started stalking her Instagram stories within 2 seconds of her posting. His behavior creeped her out and she blocked him on all social media.",
     "questions": [
       "When did he send good morning messages?",
@@ -160,6 +180,7 @@
     ]
   },
   {
+    "number": 21,
     "story": "He promised to take her to After You for dessert, then denied ever saying it. She started to doubt her memory—did he really say that? She began to question if she was going crazy or if he was just cheap.",
     "questions": [
       "What did he promise?",
@@ -168,6 +189,7 @@
     ]
   },
   {
+    "number": 22,
     "story": "After his girlfriend dumped him by changing her relationship status on Facebook, Ohm was heartbroken. One week later, he found a rebound girlfriend at a house party. He realized he was just using her to make his ex jealous.",
     "questions": [
       "How did his ex dump him?",
@@ -176,6 +198,7 @@
     ]
   },
   {
+    "number": 23,
     "story": "She nagged him about leaving his motorcycle helmet on the dining table every single day. He got tired of it and started to withdraw—just playing games with headphones on. Eventually, they disconnected and only communicated through their cat.",
     "questions": [
       "What did she nag about?",
@@ -184,6 +207,7 @@
     ]
   },
   {
+    "number": 24,
     "story": "She expected him to take her to a fancy restaurant on Silom for their anniversary. He took her to a street food market instead—budget 200 baht total. She felt disappointed and let down because she wore heels for nothing.",
     "questions": [
       "What did she expect?",
@@ -192,6 +216,7 @@
     ]
   },
   {
+    "number": 25,
     "story": "She enabled his laziness by doing everything—even ordering his food on GrabFood for him. He started to depend on her for basic tasks like finding his own phone. She began to lose herself and forgot she had her own dreams of opening a cafe.",
     "questions": [
       "What did she do for him?",
@@ -200,6 +225,7 @@
     ]
   },
   {
+    "number": 26,
     "story": "He wronged her by eating the last piece of her birthday cake that she saved in the fridge. She held a grudge for three years and mentioned it in every argument. She became bitter and couldn't enjoy cake anymore without remembering.",
     "questions": [
       "What did he eat?",
@@ -208,6 +234,7 @@
     ]
   },
   {
+    "number": 27,
     "story": "She settled for a boyfriend who never paid for dates—she always had to scan the QR code. She called it compromise, but really she was just accepting less than she deserved. Five years later, she regretted wasting her 20s on someone who never even bought her som tam.",
     "questions": [
       "What did she always have to do?",
@@ -216,6 +243,7 @@
     ]
   },
   {
+    "number": 28,
     "story": "He decided to open up about his fear of ghosts—even those Thai horror movie trailers made him cry. Being vulnerable was embarrassing, but she appreciated his honesty. Through sharing his fears, they connected and now watch comedies instead.",
     "questions": [
       "What was he afraid of?",
@@ -224,6 +252,7 @@
     ]
   },
   {
+    "number": 29,
     "story": "She did something petty—she ate all his mama noodles as revenge for him being late. He blew up and complained for an hour about his precious Tom Yum flavor. She thought he was overreacting to instant noodles that cost 7 baht.",
     "questions": [
       "What petty thing did she do?",
@@ -232,6 +261,7 @@
     ]
   },
   {
+    "number": 30,
     "story": "After the breakup, she decided to let go of all the angry Line messages she had saved for evidence. She accepted that relationships end and deleted his number. Now she's ready to start over and maybe join one of those 'singles go to Hua Hin' trips.",
     "questions": [
       "What did she delete?",
