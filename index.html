@@ -523,33 +523,39 @@
                         </div>
 
                         <div style="background: white; padding: 20px; border-radius: 15px; border: 2px solid #667eea;">
-                            <h3 style="color: #667eea; margin-bottom: 15px; text-align: center;">Parts of Speech</h3>
-                            <div style="display: grid; gap: 8px; font-size: 0.9em;">
-                                <div style="background: #e7f3ff; padding: 8px; border-radius: 6px;">
-                                    <strong>Noun:</strong> Person, place, thing
+                            <h3 style="color: #667eea; margin-bottom: 20px; text-align: center; font-size: 1.5em;">Parts of Speech</h3>
+                            <div style="display: grid; gap: 12px;">
+                                <div style="background: linear-gradient(135deg, #34D399 0%, #10B981 100%); padding: 16px; border-radius: 10px; text-align: center; color: white;">
+                                    <div style="font-size: 1.3em; font-weight: bold; margin-bottom: 5px;">NOUN</div>
+                                    <div style="font-size: 1em; opacity: 0.95;">People, Places, Things</div>
                                 </div>
-                                <div style="background: #ffe7e7; padding: 8px; border-radius: 6px;">
-                                    <strong>Verb:</strong> Action word
+                                <div style="background: linear-gradient(135deg, #F87171 0%, #DC2626 100%); padding: 16px; border-radius: 10px; text-align: center; color: white;">
+                                    <div style="font-size: 1.3em; font-weight: bold; margin-bottom: 5px;">VERB</div>
+                                    <div style="font-size: 1em; opacity: 0.95;">Action Words</div>
                                 </div>
-                                <div style="background: #e7ffe7; padding: 8px; border-radius: 6px;">
-                                    <strong>Adjective:</strong> Describes noun
+                                <div style="background: linear-gradient(135deg, #60A5FA 0%, #2563EB 100%); padding: 16px; border-radius: 10px; text-align: center; color: white;">
+                                    <div style="font-size: 1.3em; font-weight: bold; margin-bottom: 5px;">ADJECTIVE</div>
+                                    <div style="font-size: 1em; opacity: 0.95;">Describes Nouns</div>
                                 </div>
-                                <div style="background: #fff3e7; padding: 8px; border-radius: 6px;">
-                                    <strong>Adverb:</strong> Describes verb
+                                <div style="background: linear-gradient(135deg, #FBBF24 0%, #F59E0B 100%); padding: 16px; border-radius: 10px; text-align: center; color: white;">
+                                    <div style="font-size: 1.3em; font-weight: bold; margin-bottom: 5px;">ADVERB</div>
+                                    <div style="font-size: 1em; opacity: 0.95;">Describes Verbs</div>
                                 </div>
-                                <div style="background: #f3e7ff; padding: 8px; border-radius: 6px;">
-                                    <strong>Phrasal Verb:</strong> Verb + preposition
+                                <div style="background: linear-gradient(135deg, #A78BFA 0%, #7C3AED 100%); padding: 16px; border-radius: 10px; text-align: center; color: white;">
+                                    <div style="font-size: 1.3em; font-weight: bold; margin-bottom: 5px;">PHRASAL VERB</div>
+                                    <div style="font-size: 1em; opacity: 0.95;">Verb + preposition</div>
                                 </div>
                             </div>
-
                             <div style="margin-top: 20px;">
-                                <h4 style="color: #667eea; margin-bottom: 10px; font-size: 0.95em;">✏️ Quick Notes:</h4>
-                                <textarea style="width: 100%; height: 80px; padding: 10px; border: 2px solid #e9ecef; border-radius: 8px; font-size: 0.9em; resize: vertical;" placeholder="Type notes here..."></textarea>
-                            </div>
-                        </div>
-                    </div>
-                `
+                                                            <h4 style="color: #667eea; margin-bottom: 10px; font-size: 1.1em;">✏️ Quick Notes:</h4>
+                                                            <textarea style="width: 100%; height: 80px; padding: 10px; border: 2px solid #e9ecef; border-radius: 8px; font-size: 0.9em; resize: vertical;" placeholder="Type notes here..."></textarea>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            `
                     : `<div class="vocab-card"><h2>${vocab.title}</h2><p style="font-size: 1.2em;">Add vocabulary data for this set in vocab.json</p></div>`;
+
+                document.getElementById("vocabSection").innerHTML = vocabHTML;
 
                 const story = storiesData[currentSet];
                 const storyHTML = story
