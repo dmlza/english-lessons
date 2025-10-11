@@ -137,18 +137,18 @@
             }
 
             .vocab-item h3 {
-                font-size: 1.8em;
+                font-size: 2.5em;
                 margin-bottom: 5px;
             }
 
             .vocab-item .type {
-                font-size: 0.9em;
+                font-size: 1.3em;
                 opacity: 0.9;
                 margin-bottom: 10px;
             }
 
             .vocab-item .definition {
-                font-size: 1.2em;
+                font-size: 1.6em;
                 line-height: 1.6;
             }
 
@@ -506,8 +506,7 @@
                 const vocab = vocabData[currentSet];
                 const vocabHTML = vocab
                     ? `
-                    <div style="display: grid; grid-template-columns: 2fr 1fr; gap: 20px;">
-                        <div class="vocab-card">
+                    <div style="display: grid; grid-template-columns: 2.5fr 1fr; gap: 25px;">                        <div class="vocab-card">
                             <h2 style="margin-bottom: 25px; font-size: 2em;">${vocab.title}</h2>
                             ${vocab.words
                                 .map(
@@ -525,25 +524,25 @@
                         <div style="background: white; padding: 20px; border-radius: 15px; border: 2px solid #667eea;">
                             <h3 style="color: #667eea; margin-bottom: 20px; text-align: center; font-size: 1.5em;">Parts of Speech</h3>
                             <div style="display: grid; gap: 12px;">
-                                <div style="background: linear-gradient(135deg, #34D399 0%, #10B981 100%); padding: 16px; border-radius: 10px; text-align: center; color: white;">
+                                <div style="background: linear-gradient(135deg, #A7C7E7 0%, #8DB4D2 100%); padding: 16px; border-radius: 10px; text-align: center; color: #333;">
                                     <div style="font-size: 1.3em; font-weight: bold; margin-bottom: 5px;">NOUN</div>
-                                    <div style="font-size: 1em; opacity: 0.95;">People, Places, Things</div>
+                                    <div style="font-size: 1em; opacity: 0.8;">People, Places, Things</div>
                                 </div>
-                                <div style="background: linear-gradient(135deg, #F87171 0%, #DC2626 100%); padding: 16px; border-radius: 10px; text-align: center; color: white;">
+                                <div style="background: linear-gradient(135deg, #B8D4B8 0%, #9BC09B 100%); padding: 16px; border-radius: 10px; text-align: center; color: #333;">
                                     <div style="font-size: 1.3em; font-weight: bold; margin-bottom: 5px;">VERB</div>
-                                    <div style="font-size: 1em; opacity: 0.95;">Action Words</div>
+                                    <div style="font-size: 1em; opacity: 0.8;">Action Words</div>
                                 </div>
-                                <div style="background: linear-gradient(135deg, #60A5FA 0%, #2563EB 100%); padding: 16px; border-radius: 10px; text-align: center; color: white;">
+                                <div style="background: linear-gradient(135deg, #F4C7AB 0%, #E8B298 100%); padding: 16px; border-radius: 10px; text-align: center; color: #333;">
                                     <div style="font-size: 1.3em; font-weight: bold; margin-bottom: 5px;">ADJECTIVE</div>
-                                    <div style="font-size: 1em; opacity: 0.95;">Describes Nouns</div>
+                                    <div style="font-size: 1em; opacity: 0.8;">Describes Nouns</div>
                                 </div>
-                                <div style="background: linear-gradient(135deg, #FBBF24 0%, #F59E0B 100%); padding: 16px; border-radius: 10px; text-align: center; color: white;">
+                                <div style="background: linear-gradient(135deg, #DDA0DD 0%, #C98FC9 100%); padding: 16px; border-radius: 10px; text-align: center; color: #333;">
                                     <div style="font-size: 1.3em; font-weight: bold; margin-bottom: 5px;">ADVERB</div>
-                                    <div style="font-size: 1em; opacity: 0.95;">Describes Verbs</div>
+                                    <div style="font-size: 1em; opacity: 0.8;">Describes Verbs</div>
                                 </div>
-                                <div style="background: linear-gradient(135deg, #A78BFA 0%, #7C3AED 100%); padding: 16px; border-radius: 10px; text-align: center; color: white;">
+                                <div style="background: linear-gradient(135deg, #FFD4B2 0%, #F5C49A 100%); padding: 16px; border-radius: 10px; text-align: center; color: #333;">
                                     <div style="font-size: 1.3em; font-weight: bold; margin-bottom: 5px;">PHRASAL VERB</div>
-                                    <div style="font-size: 1em; opacity: 0.95;">Verb + preposition</div>
+                                    <div style="font-size: 1em; opacity: 0.8;">Verb + preposition</div>
                                 </div>
                             </div>
                             <div style="margin-top: 20px;">
